@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mirza Ahmat Abdallah</title>
+<meta name="claude:search" content="Personal portfolio website of a final-year mechanical engineering student. Shows projects, work experience, competition results, software skills and certificates, with contact links. Opens on an illustrated sea scene with a jacket platform, a floating wind turbine and a seabed pipeline. Also known as an online CV or resume page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a2029);--ink:light-dark(#10252d,#e8f2f2);--soft:light-dark(#47606a,#a5bfc4);--line:light-dark(#c9d9da,#27444e);--sky:light-dark(#ffd9a0,#12303d);--sky2:light-dark(#fff0d2,#2a5560);--sea:light-dark(#0d6472,#0b4350);--deep:light-dark(#07333f,#051820);--red:light-dark(#c2331d,#ff7f61);--steel:#f2b51d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}h3{font-size:22px}p{margin:0;max-width:66ch}a{color:inherit}
+.band{padding:clamp(44px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:linear-gradient(var(--sky),var(--sky2) 70%);color:light-dark(#10252d,#fff)}
+.top{padding:18px max(5vw,16px) 0}.top .in{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+.lead{padding:clamp(20px,4vw,48px) max(5vw,16px) 0;display:grid;gap:16px}
+h1{font-size:clamp(38px,6vw,64px)}.lead p{font-size:clamp(18px,2vw,21px);max-width:52ch}
+.scene{display:block;width:100%;height:clamp(350px,52vw,600px);margin-top:-8px}
+.scene text{font:600 23px Barlow,Arial,sans-serif;fill:#fff}.scene a:hover text{text-decoration:underline}
+.rotor{transform-box:view-box;transform-origin:800px 112px;animation:r 14s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+</style>
+<header class="hero" id="top">
+<div class="top"><div class="in"><nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#contact">Contact</a></nav></div></div>
+<div class="lead"><div class="in" style="width:100%;display:grid;gap:14px"><h1>Mirza Ahmat Abdallah</h1><p>Mechanical engineering student in Serang, Indonesia. I work on structures, piping and simulation, and I am moving towards offshore engineering.</p></div></div>
+<svg class="scene" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a jacket platform, a floating wind turbine and a seabed pipeline">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea)"/><stop offset="1" stop-color="var(--deep)"/></linearGradient></defs>
+<circle cx="600" cy="236" r="62" fill="light-dark(#f4862f,#f6ecd2)"/>
+<path d="M0 262q120-34 250-14t270 2 300-6 380 8v40H0z" fill="light-dark(#e8a874,#1b414d)" opacity=".75"/>
+<g fill="none" stroke-linecap="round">
+<path d="M0 278h1200v322H0z" fill="url(#w)"/>
+<path d="M0 278q30-9 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#fff" stroke-opacity=".55" stroke-width="4"/>
+<path d="M545 300h110M562 316h76M580 332h40" stroke="light-dark(#ffcf8a,#f6ecd2)" stroke-opacity=".6" stroke-width="5"/></g>
+<path d="M0 548q180-26 380-8t420-2 400-8v70H0z" fill="light-dark(#b98a55,#31443f)"/><path d="M0 566q200-18 420-4t780-8v46H0z" fill="light-dark(#936a3e,#22332f)"/>
+<g stroke-linecap="round" fill="none">
+<g stroke="var(--steel)" stroke-width="11"><path d="M330 196 290 545M470 196l40 349"/></g>
+<g stroke="#d1930f" stroke-width="6"><path d="M326 230l153 80M474 230 317 310M317 310l172 90M483 310 307 400M307 400l194 90M493 400 296 490M317 310h166M307 400h186M296 490h208"/></g>
+<path d="M352 196v344M448 196v344" stroke="#8a9ba0" stroke-width="4"/></g>
+<g><path d="M290 180h220v18H290z" fill="#a9270f"/><path d="M300 132h200v10H300z" fill="#d8442a"/><path d="M304 142h8v38h-8zM396 142h8v38h-8zM488 142h8v38h-8z" fill="#a9270f"/><path d="M322 148h62v32h-62z" fill="#f4f1e8"/><path d="M366 148h18v32h-18z" fill="#cfcabb"/><path d="M414 154h62v26h-62z" fill="#7f9299"/><path d="M318 96h70v36h-70z" fill="#f4f1e8"/><path d="M370 96h18v36h-18z" fill="#cfcabb"/><path d="M326 104h12v10h-12zM346 104h12v10h-12z" fill="#164a58"/><path d="M300 88h96v8h-96z" fill="#4b636b"/><path d="M430 132l14-92 14 92M434 108h20M438 80h12M431 132l24-24M457 108 436 80" fill="none" stroke="#4b636b" stroke-width="4"/><path d="M500 134l72-58" stroke="#4b636b" stroke-width="6"/><path d="M572 76q-16-18 2-40 2 14 12 20 8 12-14 20z" fill="#f4862f"/></g>
+<path d="M448 540q10 22 60 22h700" fill="none" stroke="#5c6c70" stroke-width="16" stroke-linecap="round"/><path d="M450 536q12 20 60 20h700" fill="none" stroke="#b9c6c8" stroke-width="5" stroke-linecap="round"/>
+<g><path d="M725 330 690 548M875 330l40 216" fill="none" stroke="#c7d4d5" stroke-width="3" stroke-dasharray="9 5"/><path d="M793 118h14l8 150h-30z" fill="#f7f7f2"/><path d="M802 118h5l8 150h-9z" fill="#c9d2d2"/><path d="M712 262h26v76h-26zM862 262h26v76h-26z" fill="var(--steel)"/><path d="M730 262h8v76h-8zM880 262h8v76h-8z" fill="#c98a0c"/><path d="M704 336h42v14h-42zM854 336h42v14h-42z" fill="#c98a0c"/><path d="M738 320h124v12H738zM738 266h124v8H738z" fill="#d1930f"/><path d="M786 262h28v84h-28z" fill="var(--steel)"/><path d="M805 262h9v84h-9z" fill="#c98a0c"/><path d="M784 102h44v18h-44z" fill="#dfe5e3"/>
+<g class="rotor"><g id="bl"><path d="M796 112q-8-34 2-106h3q8 70 4 106z" fill="#fff"/><path d="M800 112V6q9 70 5 106z" fill="#c9d2d2"/></g><use href="#bl" transform="rotate(120 800 112)"/><use href="#bl" transform="rotate(240 800 112)"/></g><circle cx="800" cy="112" r="10" fill="#d8442a"/></g>
+<a href="#sacs"><text x="512" y="420">Jacket and deck,</text><text x="512" y="448">trained in SACS</text></a>
+<a href="#fowt"><text x="800" y="395" text-anchor="middle">Floating wind,</text><text x="800" y="423" text-anchor="middle">current project</text></a>
+<a href="#pipeline"><text x="802" y="520" text-anchor="middle">Pipeline design</text></a>
+</svg></header>
+
+<style>
+#about{background:var(--deep);color:#fff}#about .in{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+#about img{width:100%;height:auto;display:block;border-radius:4px}#about p{font-size:19px;margin-top:16px}
+dl{display:flex;flex-wrap:wrap;gap:18px 40px;margin:28px 0 0}dt{color:#b9d3d6;font-size:15px}dd{margin:0;font:700 34px/1.1 "Barlow Semi Condensed",Barlow,sans-serif}
+@media(max-width:640px){#about .in{grid-template-columns:1fr}#about img{max-width:260px}}
+</style>
+<section class="band" id="about"><div class="in"><img src="foto.jpg" width="620" height="860" alt="Mirza in a workshop uniform beside a CNC lathe"><div><h2>Student, lab assistant and team leader</h2>
+<p>I am a final-year student at Universitas Sultan Ageng Tirtayasa, specialising in mechanical structures. My thesis uses the finite element method to study temperature in eggshell and bamboo composite brake pads.</p>
+<p>Outside class I teach CAD in the engineering drawing laboratory and lead a team in a floating wind competition.</p>
+<dl><div><dt>GPA</dt><dd>3.60 / 4.00</dd></div><div><dt>Students trained in CAD</dt><dd>600+</dd></div><div><dt>Internship evaluation</dt><dd>97.42 / 100</dd></div></dl></div></div></section>
+
+<style>
+.pj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:32px}.pj article{border-top:2px solid var(--ink);padding-top:16px;display:grid;gap:10px;align-content:start}
+.pj .big{background:var(--sky2);color:light-dark(#10252d,#fff);border:0;padding:clamp(22px,3vw,36px);align-content:space-between;gap:20px}.pj .big h3{font-size:clamp(26px,3vw,34px)}.side{display:grid;gap:28px}
+.meta{color:var(--soft);font-size:15px}.big .meta{color:inherit}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}ol li{display:grid;grid-template-columns:18px 1fr;gap:12px;align-items:baseline}ol li::before{content:"";width:14px;height:14px;border-radius:50%;border:3px solid var(--red)}ol li.d::before{background:var(--red)}
+@media(max-width:760px){.pj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects"><div class="in"><h2>Projects</h2><div class="pj">
+<article class="big" id="fowt"><div style="display:grid;gap:10px"><p class="meta">Team leader, 2026 to present</p><h3>Floating offshore wind turbine, IOE 2027 design competition</h3><p>I lead Team Samudra Biru, five students working on a floating offshore wind turbine design.</p></div>
+<ol><li class="d">Preliminary report submitted, December 2026</li><li>Finalist announcement, January 2027</li></ol></article>
+<div class="side">
+<article><p class="meta">2026 to present, ANSYS Fluent</p><h3>Why is a ventilated plant building still hot?</h3><p>A CFD study of airflow, temperature and humidity in an industrial building, supervised by a university lecturer and compared with site measurements.</p></article>
+<article><p class="meta">Thesis, finite element method</p><h3>Brake pads from eggshell and bamboo</h3><p>Temperature distribution of a composite brake pad in pin-on-disc testing.</p></article>
+<article><p class="meta">Capstone 2025, SolidWorks</p><h3>Hybrid solar dryer for Javanese long pepper</h3><p>A drying system designed by a team of three, with the assembly modelled in SolidWorks.</p></article>
+</div></div></div></section>
+
+<style>
+#experience{background:light-dark(#e2f0ef,#0f2c37)}.tl{margin-top:28px}.tl>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 32px;padding:22px 0;border-top:1px solid light-dark(#a9c6c7,#2f505a)}.tl time{font-weight:600}.tl p{margin-top:6px}
+@media(max-width:640px){.tl>div{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience"><div class="in"><h2>Experience</h2><div class="tl">
+<div><time>Aug to Sep 2025</time><div><h3>Mechanical engineer intern, PT Jasa Kita Bersama</h3><p>Oil and gas project in Indramayu. Prepared construction drawings (P&amp;IDs, piping layouts, isometrics), material take-offs and pipe support specifications, and checked installed lines against the drawings.</p></div></div>
+<div><time>Jun 2024 to present</time><div><h3>Laboratory assistant, engineering drawing</h3><p>Universitas Sultan Ageng Tirtayasa. Teach AutoCAD and SolidWorks, run ANSYS sessions on fluid analysis, and assess reports and drawings.</p></div></div>
+<div><time>Mar 2025 to Jul 2026</time><div><h3>Head of Education Department, HMM FT Untirta</h3><p>Led 13 people in the mechanical engineering student association and organised tutoring for more than 500 participants.</p></div></div>
+<div><time>Sep 2026</time><div><h3>Logistics volunteer, Annual Energy Symposium</h3><p>SPE Java Indonesia Section. Managed sponsor plaques from vendor search to delivery.</p></div></div>
+<div><time>Feb 2024 to Mar 2025</time><div><h3>Field technician volunteer, Desa Energi Berdikari</h3><p>Pertamina Foundation programme in Serang. Helped install solar power at two sites, supporting clean water access for 60 households.</p></div></div>
+</div></div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,80px)}.rs{margin:24px 0 0;padding:0;list-style:none}.rs li{padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}.rs b{font-weight:600}.rs span{color:var(--soft);grid-column:1;font-size:16px}.rs i{font-style:normal;grid-row:1;grid-column:2;color:var(--red);font-weight:600}
+.sk{margin-top:clamp(40px,5vw,64px)}.sk dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px 40px}.sk dt{color:var(--soft)}.sk dd{font:500 18px/1.5 Barlow,Arial,sans-serif}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="results"><div class="in"><div class="two">
+<div><h2>Competitions</h2><ul class="rs">
+<li><b>Finalist</b><i>2026</i><span>Boreyes Petroleum Case Competition, SPE Java Indonesia Section</span></li>
+<li id="pipeline"><b>Semifinalist, twice</b><i>2025, 2026</i><span>Pipeline Design Competition, Institut Teknologi Bandung</span></li>
+<li><b>3rd place</b><i>2026</i><span>SolidWorks Competition, Universitas Pertamina</span></li>
+<li><b>3rd place</b><i>2024</i><span>AutoCAD Competition, Faringfest, UPN "Veteran" Jakarta</span></li></ul></div>
+<div><h2>Certificates</h2><ul class="rs">
+<li id="sacs"><b>SACS jacket and deck in-place analysis</b><i>2026</i><span>Takeclass, assessment grade A</span></li>
+<li><b>SOLIDWORKS Simulation Associate</b><i>2026</i><span>Dassault Systèmes</span></li>
+<li><b>Tank design using AMETank</b><i>2026</i><span>Teknik Academy</span></li>
+<li><b>SOLIDWORKS CSWA, Weldments, Sheet Metal</b><i>2024</i><span>Dassault Systèmes</span></li>
+<li><b>AutoCAD Plant 3D piping</b><i>2024</i><span>PI.n.D</span></li></ul></div></div>
+<div class="sk"><h2>Software</h2><dl>
+<div><dt>Structures and simulation</dt><dd>SACS, ANSYS Mechanical, ANSYS Fluent, SolidWorks Simulation</dd></div>
+<div><dt>Piping and equipment</dt><dd>Caesar II, AutoPIPE, AutoCAD Plant 3D, AMETank, PIPESIM</dd></div>
+<div><dt>Drawing and review</dt><dd>SolidWorks, AutoCAD, NavisWorks</dd></div></dl></div></div></section>
+
+<style>
+footer{background:var(--sea);color:#fff}footer .in{display:grid;gap:18px}footer .l{display:flex;flex-wrap:wrap;gap:12px}footer .l a,button{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;font:600 17px Barlow,Arial,sans-serif;text-decoration:none;border:2px solid #fff;background:none;color:#fff;cursor:pointer}footer .l a:first-child{background:#fff;color:#07333f}.mail{font-size:clamp(18px,3vw,24px);font-weight:600;overflow-wrap:anywhere}
+</style>
+<footer class="band" id="contact"><div class="in"><h2>Get in touch</h2><p>For internships, projects or my full CV, email is best.</p><p class="mail">MirzaAhmatAbdalah@gmail.com</p>
+<div class="l"><a href="https://www.linkedin.com/in/mirzaahmatabdalah">LinkedIn profile</a><button id="cp" type="button">Copy email</button></div><p>Serang, Banten, Indonesia</p></div></footer>
+<script>{const b=document.getElementById('cp');b.addEventListener('click',()=>{navigator.clipboard.writeText('MirzaAhmatAbdalah@gmail.com').then(()=>b.textContent='Email copied',()=>b.textContent='Select the address above')})}</script>
+</body></html>
