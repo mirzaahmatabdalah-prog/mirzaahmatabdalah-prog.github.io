@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Mirza Ahmat Abdallah</title>
-<meta name="claude:search" content="Personal portfolio website of a final-year mechanical engineering student. Shows projects, work experience, competition results, software skills and certificates, with contact links. Opens on an illustrated sea scene with a jacket platform, a floating wind turbine and a seabed pipeline. Also known as an online CV or resume page.">
+<meta name="claude:search" content="Personal portfolio website of a final-year mechanical engineering student. Shows projects, work experience, competition results, software skills and certificates, with contact links. Opens on an illustrated sea scene with a jacket platform, a floating wind turbine and a seabed pipeline, has a button that plays calm music, and includes capstone drawings. Also known as an online CV or resume page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap">
 <style>
@@ -19,6 +19,7 @@ h2{font-size:clamp(30px,4vw,42px)}h3{font-size:22px}p{margin:0;max-width:66ch}a{
 .hero{background:linear-gradient(var(--sky),var(--sky2) 70%);color:light-dark(#10252d,#fff)}
 .top{padding:18px max(5vw,16px) 0}.top .in{display:flex;flex-wrap:wrap;gap:0 24px}
 nav a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+#mus{min-height:44px;padding:0 16px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;font:600 16px Barlow,Arial,sans-serif;cursor:pointer;margin-left:auto}@media(max-width:640px){#mus{margin-left:0}}
 .lead{padding:clamp(20px,4vw,48px) max(5vw,16px) 0;display:grid;gap:16px}
 h1{font-size:clamp(38px,6vw,64px)}.lead p{font-size:clamp(18px,2vw,21px);max-width:52ch}
 .scene{display:block;width:100%;height:clamp(350px,52vw,600px);margin-top:-8px}
@@ -26,7 +27,7 @@ h1{font-size:clamp(38px,6vw,64px)}.lead p{font-size:clamp(18px,2vw,21px);max-wid
 .rotor{transform-box:view-box;transform-origin:800px 112px;animation:r 14s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
 </style>
 <header class="hero" id="top">
-<div class="top"><div class="in"><nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#contact">Contact</a></nav></div></div>
+<div class="top"><div class="in"><nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#results">Results</a><a href="#contact">Contact</a></nav><button id="mus" type="button" aria-pressed="false">Play music</button></div></div>
 <div class="lead"><div class="in" style="width:100%;display:grid;gap:14px"><h1>Mirza Ahmat Abdallah</h1><p>Mechanical engineering student in Serang, Indonesia. I work on structures, piping and simulation, and I am moving towards offshore engineering.</p></div></div>
 <svg class="scene" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a jacket platform, a floating wind turbine and a seabed pipeline">
 <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea)"/><stop offset="1" stop-color="var(--deep)"/></linearGradient></defs>
@@ -74,8 +75,11 @@ ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}ol li{display:grid;g
 <div class="side">
 <article><p class="meta">2026 to present, ANSYS Fluent</p><h3>Why is a ventilated plant building still hot?</h3><p>A CFD study of airflow, temperature and humidity in an industrial building, supervised by a university lecturer and compared with site measurements.</p></article>
 <article><p class="meta">Thesis, finite element method</p><h3>Brake pads from eggshell and bamboo</h3><p>Temperature distribution of a composite brake pad in pin-on-disc testing.</p></article>
-<article><p class="meta">Capstone 2025, SolidWorks</p><h3>Hybrid solar dryer for Javanese long pepper</h3><p>A drying system designed by a team of three, with the assembly modelled in SolidWorks.</p></article>
-</div></div></div></section>
+</div></div>
+<style>.cap{margin-top:clamp(40px,5vw,64px);border-top:2px solid var(--ink);padding-top:16px;display:grid;gap:10px}.cap h3{font-size:clamp(26px,3vw,34px)}.figs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px;margin-top:14px}figure{margin:0;display:flex;flex-direction:column;gap:8px}figure a{flex:1;display:grid;place-items:center;background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px}figure img{display:block;width:100%;height:auto}figcaption{color:var(--soft);font-size:15px}@media(max-width:700px){.figs{grid-template-columns:1fr}}</style>
+<article class="cap" id="dryer"><p class="meta">Capstone 2025, SolidWorks</p><h3>Hybrid solar dryer for Javanese long pepper</h3><p>A drying system designed by a team of three. I drew the assembly and working drawings shown here.</p>
+<div class="figs"><figure><a href="dryer-model.jpg" aria-label="Open the model image"><img src="dryer-model.jpg" width="1000" height="1213" alt="3D model of a wooden drying box on legs with a sloped solar collector in front"></a><figcaption>Solar collector and drying box</figcaption></figure>
+<figure><a href="dryer-drawing.jpg" aria-label="Open the drawing image"><img src="dryer-drawing.jpg" width="1500" height="987" alt="Dimensioned working drawing of the drying box with top, front and side views"></a><figcaption>Working drawing of the drying box, dimensions in mm</figcaption></figure></div></article></div></section>
 
 <style>
 #experience{background:light-dark(#e2f0ef,#0f2c37)}.tl{margin-top:28px}.tl>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 32px;padding:22px 0;border-top:1px solid light-dark(#a9c6c7,#2f505a)}.tl time{font-weight:600}.tl p{margin-top:6px}
@@ -116,5 +120,17 @@ footer{background:var(--sea);color:#fff}footer .in{display:grid;gap:18px}footer 
 </style>
 <footer class="band" id="contact"><div class="in"><h2>Get in touch</h2><p>For internships, projects or my full CV, email is best.</p><p class="mail">MirzaAhmatAbdalah@gmail.com</p>
 <div class="l"><a href="https://www.linkedin.com/in/mirzaahmatabdalah">LinkedIn profile</a><button id="cp" type="button">Copy email</button></div><p>Serang, Banten, Indonesia</p></div></footer>
+<script>{
+const B=document.getElementById('mus'),BAR=3.2,CH=[[48,55,64,71],[45,52,60,67],[41,48,57,64],[43,50,59,62]],
+ME=[[76,0,79,0,83,79,76,0],[72,0,76,0,79,76,72,0],[69,72,0,76,0,72,69,0],[71,0,74,0,79,0,74,71],[76,79,0,83,0,84,83,79],[81,0,79,76,0,72,0,76],[77,0,76,72,0,69,72,0],[74,0,71,0,67,0,0,0]],hz=n=>440*2**((n-69)/12);
+let C,G,T,next=0,bar=0;
+function note(c,o,f,t,d,v,type,at){const x=c.createOscillator(),g=c.createGain();x.type=type;x.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+at);g.gain.exponentialRampToValueAtTime(.0001,t+d);x.connect(g).connect(o);x.start(t);x.stop(t+d+.05)}
+function chain(c){const g=c.createGain(),l=c.createBiquadFilter(),d=c.createDelay(1),b=c.createGain();l.type='lowpass';l.frequency.value=2200;d.delayTime.value=.4;b.gain.value=.3;g.connect(l);l.connect(c.destination);l.connect(d);d.connect(b);b.connect(d);b.connect(c.destination);return g}
+function playBar(c,o,t,n){for(const k of CH[n%4])note(c,o,hz(k),t,BAR*1.25,.07,'triangle',.7);note(c,o,hz(CH[n%4][0]-12),t,BAR,.12,'sine',.05);ME[n%8].forEach((m,i)=>{if(m&&(n%16<8||i%2==0))note(c,o,hz(m),t+i*BAR/8,1.5,.11,'sine',.012)})}
+function tick(){while(next<C.currentTime+1.5){playBar(C,G,next,bar++);next+=BAR}}
+function stop(){clearInterval(T);T=0;if(C){C.close();C=0}B.textContent='Play music';B.setAttribute('aria-pressed','false')}
+B.addEventListener('click',()=>{if(T)return stop();try{C=new (window.AudioContext||window.webkitAudioContext)();G=chain(C);bar=0;next=C.currentTime+.1;tick();T=setInterval(tick,400);B.textContent='Stop music';B.setAttribute('aria-pressed','true')}catch(e){B.textContent='Music unavailable'}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&T)stop()})
+}</script>
 <script>{const b=document.getElementById('cp');b.addEventListener('click',()=>{navigator.clipboard.writeText('MirzaAhmatAbdalah@gmail.com').then(()=>b.textContent='Email copied',()=>b.textContent='Select the address above')})}</script>
 </body></html>
